@@ -28,7 +28,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       with:
         fetch-depth: 0
-    - uses: dotnet/nbgv@6fb682b56009993421de4c4b949171a30ac794c2
+    - uses: dotnet/nbgv@1fcb2f9e12ccdc1ae2c0c47c68149948475e3644
       id: nbgv
     - name: Setup .NET
       uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73
