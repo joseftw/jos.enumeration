@@ -30,7 +30,7 @@ jobs:
           git fetch origin main &&
           git checkout -b main origin/main
           git checkout -
-      - uses: dotnet/nbgv@5979065eb4eefc4a7aac13b1a0c757c2caf1902e
+      - uses: dotnet/nbgv@ba5eac0306c4a031ae0f702158bb15ca70033d2b
         id: nbgv
       - name: Skip if bot
         run: |
